@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Official portfolio of Keith Mosiria, Kenyan digital creator, software engineer and CEO of Keith Lens Production. Explore creative work, photography, graphic design and technology.">
+  <meta name="author" content="Keith Mosiria">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Keith Mosiria | Digital Creator & Software Engineer">
+  <meta property="og:description" content="Creativity meets technology. Explore the portfolio of Keith Mosiria and Keith Lens Production.">
+  <meta property="og:url" content="https://keithmosiria.com/">
+  <title>Keith Mosiria | Digital Creator, Software Engineer & Creative Entrepreneur</title>
+  <link rel="canonical" href="https://keithmosiria.com/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"Person",
+    "name":"Keith Mosiria",
+    "url":"https://keithmosiria.com/",
+    "jobTitle":["Digital Creator","Software Engineer","CEO"],
+    "description":"Kenyan digital creator, software engineer and CEO of Keith Lens Production, with interests in graphic design, photography, photo editing, technology and digital branding.",
+    "address":{"@type":"PostalAddress","addressCountry":"KE"},
+    "sameAs":[
+      "https://www.instagram.com/_m.osiria/",
+      "https://www.tiktok.com/@_m.osiria"
+    ],
+    "worksFor":{"@type":"Organization","name":"Keith Lens Production"}
+  }
+  </script>
+  <style>
+    :root{--bg:#090909;--panel:#111;--panel2:#171717;--white:#f5f4f0;--muted:#a6a49f;--gold:#d8b45b;--gold2:#f0d58c;--line:rgba(255,255,255,.11);--max:1160px}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--white);font-family:"DM Sans",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none} .wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    .nav{position:sticky;top:0;z-index:20;background:rgba(9,9,9,.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    .navin{height:76px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font:700 1.25rem "Space Grotesk";letter-spacing:.06em}.brand span{color:var(--gold)}
+    .links{display:flex;gap:26px;align-items:center;font-size:.88rem;color:#d1d0cb}.links a:hover{color:var(--gold)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--gold);padding:11px 18px;border-radius:3px;color:var(--gold);font-weight:700;font-size:.88rem;transition:.2s}
+    .nav-cta:hover,.btn:hover{background:var(--gold);color:#111}
+    .menu{display:none;background:none;border:1px solid var(--line);color:white;padding:8px 12px}
+    .hero{min-height:690px;display:grid;align-items:center;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+    .hero:before{content:"";position:absolute;width:560px;height:560px;border:1px solid rgba(216,180,91,.2);border-radius:50%;right:-110px;top:70px;box-shadow:0 0 0 55px rgba(216,180,91,.025),0 0 0 110px rgba(216,180,91,.02)}
+    .hero:after{content:"KM";position:absolute;right:8%;top:18%;font:700 clamp(13rem,32vw,28rem)/1 "Space Grotesk";color:rgba(255,255,255,.025);pointer-events:none}
+    .hero-content{position:relative;z-index:1;max-width:780px;padding:100px 0}
+    .eyebrow{color:var(--gold);font-size:.76rem;font-weight:700;letter-spacing:.23em;text-transform:uppercase}
+    h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.12;margin:0}
+    h1{font-size:clamp(3.2rem,8vw,6.6rem);letter-spacing:-.065em;margin:18px 0}
+    h1 span{color:var(--gold)}
+    .hero p{font-size:clamp(1rem,2vw,1.2rem);color:#c0beb8;max-width:640px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn.fill{background:var(--gold);color:#111}.btn.fill:hover{background:var(--gold2)}
+    .meta{display:flex;gap:28px;flex-wrap:wrap;margin-top:58px;color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.1em}
+    .meta b{color:var(--white);display:block;font-size:.94rem;letter-spacing:0;text-transform:none}
+    section{padding:105px 0;border-bottom:1px solid var(--line)}
+    .section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:42px}
+    .section-head h2{font-size:clamp(2.2rem,5vw,3.8rem);letter-spacing:-.05em;margin-top:12px}
+    .section-head p{max-width:390px;color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:70px;align-items:start}
+    .monogram{min-height:390px;background:radial-gradient(circle at 50% 45%,rgba(216,180,91,.17),transparent 55%),linear-gradient(145deg,#191919,#090909);border:1px solid rgba(216,180,91,.28);display:grid;place-items:center;position:relative;overflow:hidden}
+    .monogram:before,.monogram:after{content:"";position:absolute;border:1px solid rgba(216,180,91,.22);border-radius:50%;width:280px;height:280px}
+    .monogram:after{width:340px;height:340px}
+    .monogram strong{font:700 8rem "Space Grotesk";letter-spacing:-.12em;color:var(--gold);z-index:1}
+    .about-copy h3{font-size:1.65rem;margin-bottom:18px}.about-copy p{color:#b8b6b0}
+    .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}.chip{border:1px solid var(--line);padding:8px 12px;color:#d6d4ce;font-size:.82rem}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{background:linear-gradient(145deg,#171717,#0e0e0e);border:1px solid var(--line);padding:27px;min-height:220px;transition:.25s}
+    .card:hover{border-color:rgba(216,180,91,.6);transform:translateY(-4px)}
+    .card .num{color:var(--gold);font:600 .82rem "Space Grotesk";letter-spacing:.15em}
+    .card h3{font-size:1.35rem;margin:30px 0 10px}.card p{color:var(--muted);font-size:.92rem;margin:0}
+    .company{background:linear-gradient(110deg,rgba(216,180,91,.09),transparent 60%),#101010}
+    .company-box{border:1px solid rgba(216,180,91,.3);padding:clamp(28px,6vw,65px);display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+    .company h2{font-size:clamp(2.4rem,5vw,4.2rem);margin:15px 0}.company p{color:#b8b6b0}
+    .company-mark{font:700 clamp(3rem,8vw,7rem)/1 "Space Grotesk";color:var(--gold);text-align:center;letter-spacing:-.08em}
+    .portfolio-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+    .project{min-height:245px;padding:26px;display:flex;flex-direction:column;justify-content:end;background:linear-gradient(145deg,#202020,#101010);border:1px solid var(--line);position:relative;overflow:hidden}
+    .project:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(216,180,91,.16),transparent 38%)}
+    .project>*{position:relative}.project small{color:var(--gold);letter-spacing:.15em;text-transform:uppercase}.project h3{font-size:1.6rem;margin:8px 0}.project p{color:var(--muted);margin:0;max-width:440px}
+    .project-note{font-size:.8rem;color:var(--muted);margin-top:18px}
+    .contact{background:linear-gradient(130deg,#17140d,#0b0b0b 60%)}
+    .contact-box{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+    .contact h2{font-size:clamp(2.5rem,6vw,4.8rem);max-width:650px;margin:14px 0}
+    .socials{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.socials a{border-bottom:1px solid var(--gold);padding:7px 0;color:#e7d7ae}
+    footer{padding:28px 0;color:#888;font-size:.8rem}.footerin{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+    @media(max-width:800px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:#101010;padding:20px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.nav-cta{display:none}.about-grid,.company-box{grid-template-columns:1fr;gap:30px}.cards{grid-template-columns:1fr 1fr}.hero{min-height:620px}.hero:before{right:-300px}}
+    @media(max-width:540px){.wrap{width:min(var(--max),calc(100% - 32px))}section{padding:75px 0}.section-head{display:block}.section-head p{margin-top:18px}.cards,.portfolio-grid{grid-template-columns:1fr}.monogram{min-height:280px}.monogram strong{font-size:6rem}.meta{gap:18px}.hero-content{padding:80px 0}.hero{min-height:600px}}
+  </style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap navin">
+    <a class="brand" href="#home" aria-label="Keith Mosiria home">K<span>M</span>.</a>
+    <nav class="links" id="navlinks" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#company">Keith Lens</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="#contact">Let's connect ↗</a>
+    <button class="menu" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-content">
+      <div class="eyebrow">Kenya · Creative technology · Visual storytelling</div>
+      <h1>KEITH<br><span>MOSIRIA.</span></h1>
+      <p>Digital creator, software engineer and creative entrepreneur. I bring ideas to life where creativity meets technology.</p>
+      <div class="actions"><a class="btn fill" href="#portfolio">Explore my work ↗</a><a class="btn" href="#about">Discover my story</a></div>
+      <div class="meta">
+        <div><b>Digital creator</b>Creative direction</div>
+        <div><b>Software engineer</b>Technology & innovation</div>
+        <div><b>CEO</b>Keith Lens Production</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">01 / The person behind the work</div><h2>About me<span style="color:var(--gold)">.</span></h2></div><p>A creative mindset, a technical perspective and a passion for building meaningful digital experiences.</p></div>
+      <div class="about-grid">
+        <div class="monogram" aria-label="KM monogram"><strong>KM.</strong></div>
+        <div class="about-copy">
+          <h3>Creativity with purpose. Technology with vision.</h3>
+          <p>I'm Keith Mosiria, a Kenyan digital creator, software engineer and creative entrepreneur. My interests sit at the intersection of visual storytelling, design and technology.</p>
+          <p>As CEO of Keith Lens Production, I bring together photography, graphic design, photo editing and digital branding to help ideas take shape and stories make an impact.</p>
+          <p>I’m continually exploring new tools, techniques and technologies to expand what I can create and build.</p>
+          <div class="chips"><span class="chip">Graphic design</span><span class="chip">Photography</span><span class="chip">Photo editing</span><span class="chip">Technology</span><span class="chip">Digital branding</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="expertise">
+    <div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">02 / What I do</div><h2>Areas of expertise<span style="color:var(--gold)">.</span></h2></div><p>Creative and technical disciplines that shape my approach to projects and problem-solving.</p></div>
+      <div class="cards">
+        <article class="card"><div class="num">01 — DESIGN</div><h3>Graphic design</h3><p>Visual concepts, promotional designs and brand-focused graphics that communicate clearly.</p></article>
+        <article class="card"><div class="num">02 — VISUALS</div><h3>Photography</h3><p>Capturing people, moments and stories through thoughtful visual composition.</p></article>
+        <article class="card"><div class="num">03 — FINISH</div><h3>Photo editing</h3><p>Image refinement, colour, detail and polished visual presentation.</p></article>
+        <article class="card"><div class="num">04 — DIGITAL</div><h3>Technology</h3><p>Exploring software, digital tools and technology-led ways to solve problems.</p></article>
+        <article class="card"><div class="num">05 — IDENTITY</div><h3>Digital branding</h3><p>Building consistent visual identities and digital presence for people and brands.</p></article>
+        <article class="card"><div class="num">06 — BUILD</div><h3>Software engineering</h3><p>A technical discipline focused on designing, developing and improving digital solutions.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="company" id="company">
+    <div class="wrap">
+      <div class="company-box">
+        <div><div class="eyebrow">03 / Founder & CEO</div><h2>Keith Lens<br><span style="color:var(--gold)">Production.</span></h2><p>A creative production identity led by Keith Mosiria, bringing together photography, graphic design, image editing and digital branding.</p><p><strong style="color:var(--white)">The vision:</strong> create visuals and digital experiences that help people and brands present themselves with confidence.</p><a class="btn" href="#contact">Discuss a project ↗</a></div>
+        <div class="company-mark">KEITH<br>LENS<span style="color:#f5f4f0">.</span><div style="font:500 .8rem 'DM Sans';letter-spacing:.32em;color:#c6b27e;margin-top:18px">PRODUCTION</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">04 / Selected disciplines</div><h2>Creative portfolio<span style="color:var(--gold)">.</span></h2></div><p>A home for selected work, experiments and collaborations. Add your strongest original projects here as you publish them.</p></div>
+      <div class="portfolio-grid">
+        <article class="project"><small>Visual storytelling</small><h3>Photography</h3><p>Portraits, events and visual stories captured through the lens.</p></article>
+        <article class="project"><small>Creative design</small><h3>Graphic design</h3><p>Logos, posters, promotional artwork and visual identities.</p></article>
+        <article class="project"><small>Image craft</small><h3>Photo editing</h3><p>Retouching and image enhancement with a natural, considered finish.</p></article>
+        <article class="project"><small>Digital presence</small><h3>Branding & technology</h3><p>Digital identity, creative concepts and technology-led ideas.</p></article>
+      </div>
+      <p class="project-note">Portfolio categories are presented as areas of work, not claims of specific client projects. Replace or expand them with real project images, descriptions and credits.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-box">
+      <div><div class="eyebrow">05 / Start a conversation</div><h2>Have an idea?<br>Let's create something meaningful.</h2><p style="color:var(--muted);max-width:560px">For creative collaborations, project enquiries and professional connections, find me on my social platforms.</p>
+        <div class="socials"><a href="https://www.instagram.com/_m.osiria/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://www.tiktok.com/@_m.osiria" target="_blank" rel="noopener noreferrer">TikTok ↗</a></div>
+      </div>
+      <div class="company-mark" style="font-size:4rem">KM<span style="color:#f5f4f0">.</span></div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap footerin"><span>© <span id="year"></span> Keith Mosiria. All rights reserved.</span><span>Designed around creativity, technology & vision.</span><a href="#home" style="color:var(--gold)">Back to top ↑</a></div></footer>
+<script>
+  const menuBtn=document.getElementById('menuBtn'), navlinks=document.getElementById('navlinks');
+  menuBtn.addEventListener('click',()=>{const open=navlinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
+  navlinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navlinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
+  document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
