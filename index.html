@@ -1,186 +1,142 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090909">
-  <meta name="description" content="Official portfolio of Keith Mosiria, Kenyan digital creator, software engineer and CEO of Keith Lens Production. Explore creative work, photography, graphic design and technology.">
-  <meta name="author" content="Keith Mosiria">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Keith Mosiria | Digital Creator & Software Engineer">
-  <meta property="og:description" content="Creativity meets technology. Explore the portfolio of Keith Mosiria and Keith Lens Production.">
-  <meta property="og:url" content="https://keithmosiria.com/">
-  <title>Keith Mosiria | Digital Creator, Software Engineer & Creative Entrepreneur</title>
-  <link rel="canonical" href="https://keithmosiria.com/">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <script type="application/ld+json">
-  {
-    "@context":"https://schema.org",
-    "@type":"Person",
-    "name":"Keith Mosiria",
-    "url":"https://keithmosiria.com/",
-    "jobTitle":["Digital Creator","Software Engineer","CEO"],
-    "description":"Kenyan digital creator, software engineer and CEO of Keith Lens Production, with interests in graphic design, photography, photo editing, technology and digital branding.",
-    "address":{"@type":"PostalAddress","addressCountry":"KE"},
-    "sameAs":[
-      "https://www.instagram.com/_m.osiria/",
-      "https://www.tiktok.com/@_m.osiria"
-    ],
-    "worksFor":{"@type":"Organization","name":"Keith Lens Production"}
-  }
-  </script>
-  <style>
-    :root{--bg:#090909;--panel:#111;--panel2:#171717;--white:#f5f4f0;--muted:#a6a49f;--gold:#d8b45b;--gold2:#f0d58c;--line:rgba(255,255,255,.11);--max:1160px}
-    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--white);font-family:"DM Sans",sans-serif;line-height:1.65}
-    a{color:inherit;text-decoration:none} .wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
-    .nav{position:sticky;top:0;z-index:20;background:rgba(9,9,9,.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
-    .navin{height:76px;display:flex;align-items:center;justify-content:space-between}
-    .brand{font:700 1.25rem "Space Grotesk";letter-spacing:.06em}.brand span{color:var(--gold)}
-    .links{display:flex;gap:26px;align-items:center;font-size:.88rem;color:#d1d0cb}.links a:hover{color:var(--gold)}
-    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--gold);padding:11px 18px;border-radius:3px;color:var(--gold);font-weight:700;font-size:.88rem;transition:.2s}
-    .nav-cta:hover,.btn:hover{background:var(--gold);color:#111}
-    .menu{display:none;background:none;border:1px solid var(--line);color:white;padding:8px 12px}
-    .hero{min-height:690px;display:grid;align-items:center;position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
-    .hero:before{content:"";position:absolute;width:560px;height:560px;border:1px solid rgba(216,180,91,.2);border-radius:50%;right:-110px;top:70px;box-shadow:0 0 0 55px rgba(216,180,91,.025),0 0 0 110px rgba(216,180,91,.02)}
-    .hero:after{content:"KM";position:absolute;right:8%;top:18%;font:700 clamp(13rem,32vw,28rem)/1 "Space Grotesk";color:rgba(255,255,255,.025);pointer-events:none}
-    .hero-content{position:relative;z-index:1;max-width:780px;padding:100px 0}
-    .eyebrow{color:var(--gold);font-size:.76rem;font-weight:700;letter-spacing:.23em;text-transform:uppercase}
-    h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.12;margin:0}
-    h1{font-size:clamp(3.2rem,8vw,6.6rem);letter-spacing:-.065em;margin:18px 0}
-    h1 span{color:var(--gold)}
-    .hero p{font-size:clamp(1rem,2vw,1.2rem);color:#c0beb8;max-width:640px}
-    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn.fill{background:var(--gold);color:#111}.btn.fill:hover{background:var(--gold2)}
-    .meta{display:flex;gap:28px;flex-wrap:wrap;margin-top:58px;color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.1em}
-    .meta b{color:var(--white);display:block;font-size:.94rem;letter-spacing:0;text-transform:none}
-    section{padding:105px 0;border-bottom:1px solid var(--line)}
-    .section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:42px}
-    .section-head h2{font-size:clamp(2.2rem,5vw,3.8rem);letter-spacing:-.05em;margin-top:12px}
-    .section-head p{max-width:390px;color:var(--muted);margin:0}
-    .about-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:70px;align-items:start}
-    .monogram{min-height:390px;background:radial-gradient(circle at 50% 45%,rgba(216,180,91,.17),transparent 55%),linear-gradient(145deg,#191919,#090909);border:1px solid rgba(216,180,91,.28);display:grid;place-items:center;position:relative;overflow:hidden}
-    .monogram:before,.monogram:after{content:"";position:absolute;border:1px solid rgba(216,180,91,.22);border-radius:50%;width:280px;height:280px}
-    .monogram:after{width:340px;height:340px}
-    .monogram strong{font:700 8rem "Space Grotesk";letter-spacing:-.12em;color:var(--gold);z-index:1}
-    .about-copy h3{font-size:1.65rem;margin-bottom:18px}.about-copy p{color:#b8b6b0}
-    .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}.chip{border:1px solid var(--line);padding:8px 12px;color:#d6d4ce;font-size:.82rem}
-    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-    .card{background:linear-gradient(145deg,#171717,#0e0e0e);border:1px solid var(--line);padding:27px;min-height:220px;transition:.25s}
-    .card:hover{border-color:rgba(216,180,91,.6);transform:translateY(-4px)}
-    .card .num{color:var(--gold);font:600 .82rem "Space Grotesk";letter-spacing:.15em}
-    .card h3{font-size:1.35rem;margin:30px 0 10px}.card p{color:var(--muted);font-size:.92rem;margin:0}
-    .company{background:linear-gradient(110deg,rgba(216,180,91,.09),transparent 60%),#101010}
-    .company-box{border:1px solid rgba(216,180,91,.3);padding:clamp(28px,6vw,65px);display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
-    .company h2{font-size:clamp(2.4rem,5vw,4.2rem);margin:15px 0}.company p{color:#b8b6b0}
-    .company-mark{font:700 clamp(3rem,8vw,7rem)/1 "Space Grotesk";color:var(--gold);text-align:center;letter-spacing:-.08em}
-    .portfolio-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-    .project{min-height:245px;padding:26px;display:flex;flex-direction:column;justify-content:end;background:linear-gradient(145deg,#202020,#101010);border:1px solid var(--line);position:relative;overflow:hidden}
-    .project:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(216,180,91,.16),transparent 38%)}
-    .project>*{position:relative}.project small{color:var(--gold);letter-spacing:.15em;text-transform:uppercase}.project h3{font-size:1.6rem;margin:8px 0}.project p{color:var(--muted);margin:0;max-width:440px}
-    .project-note{font-size:.8rem;color:var(--muted);margin-top:18px}
-    .contact{background:linear-gradient(130deg,#17140d,#0b0b0b 60%)}
-    .contact-box{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
-    .contact h2{font-size:clamp(2.5rem,6vw,4.8rem);max-width:650px;margin:14px 0}
-    .socials{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.socials a{border-bottom:1px solid var(--gold);padding:7px 0;color:#e7d7ae}
-    footer{padding:28px 0;color:#888;font-size:.8rem}.footerin{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
-    @media(max-width:800px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:#101010;padding:20px 24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.nav-cta{display:none}.about-grid,.company-box{grid-template-columns:1fr;gap:30px}.cards{grid-template-columns:1fr 1fr}.hero{min-height:620px}.hero:before{right:-300px}}
-    @media(max-width:540px){.wrap{width:min(var(--max),calc(100% - 32px))}section{padding:75px 0}.section-head{display:block}.section-head p{margin-top:18px}.cards,.portfolio-grid{grid-template-columns:1fr}.monogram{min-height:280px}.monogram strong{font-size:6rem}.meta{gap:18px}.hero-content{padding:80px 0}.hero{min-height:600px}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KEITH MOSIRIA. — Capturing Moments Into Memories</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,600&family=Inter:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--panel:#f8f6f1;--white:#111;--muted:#5e5c57;--gold:#b8963a;--gold2:#d8b45b;--gold-grad:linear-gradient(135deg,#b8963a,#e8c96a,#9a7a24);--line:rgba(0,0,0,.12);--max:1160px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--white);font-family:Inter,sans-serif;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:"Playfair Display",serif}
+.gold-text{background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.italic{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.navin{display:flex;justify-content:space-between;align-items:center;height:72px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-mark{width:44px;height:44px;border:1.5px solid var(--gold);border-radius:50%;display:grid;place-items:center;background:#fff}
+.logo-mark span{font-family:"Playfair Display",serif;font-weight:900;font-size:18px}
+.logo-mark span b{color:var(--gold)}
+.logo-text{line-height:1}.logo-text strong{font-family:"Playfair Display",serif;font-size:19px}
+.logo-text small{display:block;font-size:9px;letter-spacing:3px;color:var(--gold);font-weight:700;margin-top:2px}
+.links{display:flex;gap:26px;align-items:center;font-size:.85rem;color:#333;font-weight:500}
+.btn{background:var(--gold-grad);color:#fff!important;padding:11px 18px;border-radius:999px;font-weight:700;font-size:.85rem;box-shadow:0 8px 20px rgba(184,150,58,.25)}
+.btn-outline{border:1px solid #111;padding:11px 18px;border-radius:999px;font-weight:600;font-size:.85rem;background:#fff}
+.hero{padding:56px 0 40px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--gold);color:#8a6d1f;background:#fff8e1;padding:7px 12px;border-radius:999px;font-size:11px;letter-spacing:2px;font-weight:700}
+.hero h1{font-size:clamp(48px,8vw,88px);line-height:.95;letter-spacing:-2px;margin:18px 0 10px;font-weight:900}
+.hero h1 em{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600}
+.motto{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(22px,3vw,32px);color:#6b5a1a;margin:8px 0 12px}
+.hero p{max-width:620px;color:var(--muted);font-size:1.05rem}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.hero-img{border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.12);position:relative}
+.hero-img img{width:100%;height:520px;object-fit:cover;display:block}
+.hero-img span{position:absolute;bottom:14px;left:14px;background:#fff;padding:10px 14px;border-radius:999px;font-size:12px;font-weight:700;border:1px solid var(--gold)}
+.hero-meta{display:flex;gap:28px;flex-wrap:wrap;margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:.9rem}
+.hero-meta b{display:block;font-family:"Playfair Display",serif;font-size:1.15rem}
+.section{padding:56px 0}.label{font-size:11px;letter-spacing:3px;color:var(--gold);font-weight:800}
+.section h2{font-size:clamp(32px,5vw,52px);line-height:1.05;letter-spacing:-1px;margin:12px 0 14px}
+.section p.lead{color:var(--muted);max-width:680px}
+.grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;margin-top:26px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:26px}
+.card p{color:var(--muted);font-size:.95rem}.list{list-style:none;margin-top:14px}
+.list li{padding:10px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;font-size:.92rem}
+.list li b{font-family:"Playfair Display",serif}
+.expert{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.expert div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
+.expert h3{margin:10px 0 6px;font-size:1.15rem}.expert p{color:var(--muted);font-size:.9rem}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+.gal{border-radius:18px;overflow:hidden;position:relative;border:1px solid var(--line);aspect-ratio:4/5;background:#eee}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:.4s}
+.gal:hover img{transform:scale(1.05)}
+.gal div{position:absolute;left:0;right:0;bottom:0;padding:18px 16px;background:linear-gradient(transparent,rgba(0,0,0,.85));color:#fff}
+.gal small{letter-spacing:2px;font-weight:700;font-size:11px;color:#e8c96a}
+.gal h4{font-family:"Playfair Display",serif;font-size:21px;line-height:1.1}
+.gal p{font-size:.85rem;opacity:.85}
+.contact{background:#111;color:#fff;border-radius:24px;padding:34px;display:grid;grid-template-columns:1.1fr .9fr;gap:26px}
+.contact .lead{color:#c9c9c9}
+.contact-card{background:#1c1a14;border:1px solid rgba(255,255,255,.15);border-radius:18px;padding:20px}
+.contact-card a{display:block;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:.95rem}
+.contact-card a b{color:var(--gold2);display:block;font-size:11px;letter-spacing:2px}
+footer{padding:26px 0;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+@media(max-width:800px){.hero-grid,.grid,.contact{grid-template-columns:1fr}.expert,.gallery{grid-template-columns:1fr 1fr}.links{display:none}.hero-img img{height:360px}}
+@media(max-width:520px){.expert,.gallery{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
-<header class="nav">
-  <div class="wrap navin">
-    <a class="brand" href="#home" aria-label="Keith Mosiria home">K<span>M</span>.</a>
-    <nav class="links" id="navlinks" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#expertise">Expertise</a><a href="#company">Keith Lens</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a>
-    </nav>
-    <a class="nav-cta" href="#contact">Let's connect ↗</a>
-    <button class="menu" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
-  </div>
-</header>
-<main>
-  <section class="hero" id="home">
-    <div class="wrap hero-content">
-      <div class="eyebrow">Kenya · Creative technology · Visual storytelling</div>
-      <h1>KEITH<br><span>MOSIRIA.</span></h1>
-      <p>Digital creator, software engineer and creative entrepreneur. I bring ideas to life where creativity meets technology.</p>
-      <div class="actions"><a class="btn fill" href="#portfolio">Explore my work ↗</a><a class="btn" href="#about">Discover my story</a></div>
-      <div class="meta">
-        <div><b>Digital creator</b>Creative direction</div>
-        <div><b>Software engineer</b>Technology & innovation</div>
-        <div><b>CEO</b>Keith Lens Production</div>
-      </div>
-    </div>
-  </section>
+<nav class="nav"><div class="wrap navin">
+<a href="#" class="logo"><div class="logo-mark"><span>K<b>M</b></span></div><div class="logo-text"><strong>KEITH <span style="color:#b8963a">MOSIRIA.</span></strong><small>CAPTURING MOMENTS</small></div></a>
+<div class="links"><a href="#about">About</a><a href="#work">Work</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a><a class="btn" href="https://wa.me/254735237048">WhatsApp Me →</a></div>
+</div></nav>
 
-  <section id="about">
-    <div class="wrap">
-      <div class="section-head"><div><div class="eyebrow">01 / The person behind the work</div><h2>About me<span style="color:var(--gold)">.</span></h2></div><p>A creative mindset, a technical perspective and a passion for building meaningful digital experiences.</p></div>
-      <div class="about-grid">
-        <div class="monogram" aria-label="KM monogram"><strong>KM.</strong></div>
-        <div class="about-copy">
-          <h3>Creativity with purpose. Technology with vision.</h3>
-          <p>I'm Keith Mosiria, a Kenyan digital creator, software engineer and creative entrepreneur. My interests sit at the intersection of visual storytelling, design and technology.</p>
-          <p>As CEO of Keith Lens Production, I bring together photography, graphic design, photo editing and digital branding to help ideas take shape and stories make an impact.</p>
-          <p>I’m continually exploring new tools, techniques and technologies to expand what I can create and build.</p>
-          <div class="chips"><span class="chip">Graphic design</span><span class="chip">Photography</span><span class="chip">Photo editing</span><span class="chip">Technology</span><span class="chip">Digital branding</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
+<header class="hero"><div class="wrap">
+<div class="hero-grid">
+<div>
+<span class="kicker">TAITA TAVETA • VOI • KENYA</span>
+<h1>KEITH<br><em>MOSIRIA.</em> <span class="gold-text">Creator.</span></h1>
+<div class="motto">“Capturing Moments Into Memories”</div>
+<p>Digital creator, software engineer & creative entrepreneur from <b style="color:#111">Voi, Taita Taveta.</b> I bring ideas to life where creativity meets technology — photography, design & code that feels premium.</p>
+<div class="hero-cta"><a class="btn" href="#gallery">View My Work →</a><a class="btn-outline" href="https://wa.me/254735237048">Book A Shoot</a></div>
+<div class="hero-meta"><div><b>CEO — Keith Lens</b><span>Production</span></div><div><b>Voi, Taita Taveta</b><span>Based in Kenya</span></div><div><b class="gold-text">Moments → Memories</b><span>Our Promise</span></div></div>
+</div>
+<div class="hero-img"><img src="photo1.jpg" alt="Keith Mosiria sunset"><span>✦ GOLDEN HOUR • VOI</span></div>
+</div>
+</div></header>
 
-  <section id="expertise">
-    <div class="wrap">
-      <div class="section-head"><div><div class="eyebrow">02 / What I do</div><h2>Areas of expertise<span style="color:var(--gold)">.</span></h2></div><p>Creative and technical disciplines that shape my approach to projects and problem-solving.</p></div>
-      <div class="cards">
-        <article class="card"><div class="num">01 — DESIGN</div><h3>Graphic design</h3><p>Visual concepts, promotional designs and brand-focused graphics that communicate clearly.</p></article>
-        <article class="card"><div class="num">02 — VISUALS</div><h3>Photography</h3><p>Capturing people, moments and stories through thoughtful visual composition.</p></article>
-        <article class="card"><div class="num">03 — FINISH</div><h3>Photo editing</h3><p>Image refinement, colour, detail and polished visual presentation.</p></article>
-        <article class="card"><div class="num">04 — DIGITAL</div><h3>Technology</h3><p>Exploring software, digital tools and technology-led ways to solve problems.</p></article>
-        <article class="card"><div class="num">05 — IDENTITY</div><h3>Digital branding</h3><p>Building consistent visual identities and digital presence for people and brands.</p></article>
-        <article class="card"><div class="num">06 — BUILD</div><h3>Software engineering</h3><p>A technical discipline focused on designing, developing and improving digital solutions.</p></article>
-      </div>
-    </div>
-  </section>
+<section class="section" id="about"><div class="wrap">
+<span class="label">01 — ABOUT</span>
+<h2>From <span class="gold-text">Voi</span> to the World.</h2>
+<p class="lead">I’m Keith Mosiria — photographer, designer & developer. From the hills of Taita Taveta, I help people, brands and events tell their story beautifully.</p>
+<div class="grid">
+<div class="card"><h3>Who I Am</h3><p>I’m the founder of <b>Keith Lens Production</b>. I started with a camera and a laptop in Voi — now I shoot portraits, events, products, and I design brands and build websites that make small businesses look big.</p><p style="margin-top:12px" class="italic">“Every photo should feel like a memory you can touch.”</p><ul class="list"><li><span>Location</span><b>Taita Taveta, Voi</b></li><li><span>Brand</span><b>Keith Lens Production</b></li><li><span>Motto</span><b>Capturing Moments Into Memories</b></li></ul></div>
+<div class="card" style="background:#111;color:#fff"><span class="label" style="color:#d8b45b">KEITH LENS PRODUCTION</span><h3 style="color:#fff;font-size:28px;line-height:1.1;margin-top:10px">Your story,<br><span class="gold-text">beautifully told.</span></h3><p style="color:#c9c9c9;margin-top:10px">Portraits • Events • Branding • Websites</p><div style="margin-top:18px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="https://wa.me/254735237048">WhatsApp</a><a href="tel:+254791003683" style="border:1px solid #fff;padding:11px 18px;border-radius:999px;font-size:.85rem">Call Me</a></div></div>
+</div>
+</div></section>
 
-  <section class="company" id="company">
-    <div class="wrap">
-      <div class="company-box">
-        <div><div class="eyebrow">03 / Founder & CEO</div><h2>Keith Lens<br><span style="color:var(--gold)">Production.</span></h2><p>A creative production identity led by Keith Mosiria, bringing together photography, graphic design, image editing and digital branding.</p><p><strong style="color:var(--white)">The vision:</strong> create visuals and digital experiences that help people and brands present themselves with confidence.</p><a class="btn" href="#contact">Discuss a project ↗</a></div>
-        <div class="company-mark">KEITH<br>LENS<span style="color:#f5f4f0">.</span><div style="font:500 .8rem 'DM Sans';letter-spacing:.32em;color:#c6b27e;margin-top:18px">PRODUCTION</div></div>
-      </div>
-    </div>
-  </section>
+<section class="section" id="work" style="background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+<span class="label">02 — EXPERTISE</span><h2>What I Do Best</h2>
+<div class="expert">
+<div><span>📸</span><h3>Photography</h3><p>Portraits, events, graduations & lifestyle in Voi & Taita Taveta.</p></div>
+<div><span>🎨</span><h3>Graphic Design</h3><p>Posters, logos, flyers & brand kits that look premium.</p></div>
+<div><span>✨</span><h3>Photo Editing</h3><p>Clean retouching, cinematic color & sharp delivery.</p></div>
+<div><span>💻</span><h3>Software Engineering</h3><p>Modern websites & web apps — like this one.</p></div>
+<div><span>👑</span><h3>Digital Branding</h3><p>Instagram growth, visual identity & content that sells.</p></div>
+<div><span>🎬</span><h3>Video & Content</h3><p>Reels, event highlights & storytelling for social media.</p></div>
+</div>
+</div></section>
 
-  <section id="portfolio">
-    <div class="wrap">
-      <div class="section-head"><div><div class="eyebrow">04 / Selected disciplines</div><h2>Creative portfolio<span style="color:var(--gold)">.</span></h2></div><p>A home for selected work, experiments and collaborations. Add your strongest original projects here as you publish them.</p></div>
-      <div class="portfolio-grid">
-        <article class="project"><small>Visual storytelling</small><h3>Photography</h3><p>Portraits, events and visual stories captured through the lens.</p></article>
-        <article class="project"><small>Creative design</small><h3>Graphic design</h3><p>Logos, posters, promotional artwork and visual identities.</p></article>
-        <article class="project"><small>Image craft</small><h3>Photo editing</h3><p>Retouching and image enhancement with a natural, considered finish.</p></article>
-        <article class="project"><small>Digital presence</small><h3>Branding & technology</h3><p>Digital identity, creative concepts and technology-led ideas.</p></article>
-      </div>
-      <p class="project-note">Portfolio categories are presented as areas of work, not claims of specific client projects. Replace or expand them with real project images, descriptions and credits.</p>
-    </div>
-  </section>
+<section class="section" id="gallery"><div class="wrap">
+<span class="label">03 — GALLERY</span>
+<h2>Recent Work <span class="italic">from Voi</span></h2>
+<p class="lead">Shot by Keith Lens Production — golden hours, road stories, detail & real moments.</p>
+<div class="gallery">
+<div class="gal"><img src="photo2.jpg" alt="Villa sunset"><div><small>GOLDEN HOUR</small><h4>Villa Sunset</h4><p>Coast light, warm memories</p></div></div>
+<div class="gal"><img src="photo3.jpg" alt="Road story"><div><small>ON THE ROAD</small><h4>Road Stories</h4><p>Taita Taveta in motion</p></div></div>
+<div class="gal"><img src="photo4.jpg" alt="Detail shot"><div><small>DETAIL</small><h4>Details Matter</h4><p>Sharp, clean, premium</p></div></div>
+<div class="gal"><img src="photo5.jpg" alt="Friends"><div><small>LIFESTYLE</small><h4>Real Moments</h4><p>Friends, laughs, golden light</p></div></div>
+<div class="gal"><img src="photo6.jpg" alt="Trust"><div><small>PORTRAIT</small><h4>TRUST</h4><p>Character in every frame</p></div></div>
+<div class="gal"><img src="photo1.jpg" alt="Sunset"><div><small>SIGNATURE</small><h4>Capturing Moments</h4><p>Into memories</p></div></div>
+</div>
+</div></section>
 
-  <section class="contact" id="contact">
-    <div class="wrap contact-box">
-      <div><div class="eyebrow">05 / Start a conversation</div><h2>Have an idea?<br>Let's create something meaningful.</h2><p style="color:var(--muted);max-width:560px">For creative collaborations, project enquiries and professional connections, find me on my social platforms.</p>
-        <div class="socials"><a href="https://www.instagram.com/_m.osiria/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://www.tiktok.com/@_m.osiria" target="_blank" rel="noopener noreferrer">TikTok ↗</a></div>
-      </div>
-      <div class="company-mark" style="font-size:4rem">KM<span style="color:#f5f4f0">.</span></div>
-    </div>
-  </section>
-</main>
-<footer><div class="wrap footerin"><span>© <span id="year"></span> Keith Mosiria. All rights reserved.</span><span>Designed around creativity, technology & vision.</span><a href="#home" style="color:var(--gold)">Back to top ↑</a></div></footer>
-<script>
-  const menuBtn=document.getElementById('menuBtn'), navlinks=document.getElementById('navlinks');
-  menuBtn.addEventListener('click',()=>{const open=navlinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
-  navlinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navlinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
-  document.getElementById('year').textContent=new Date().getFullYear();
-</script>
+<section class="section" id="contact"><div class="wrap">
+<div class="contact">
+<div><span class="label" style="color:#d8b45b">04 — LET'S TALK</span><h2 style="font-size:clamp(32px,5vw,48px)">Let’s Create<br>Something <span class="gold-text">Timeless.</span></h2><p class="lead">Based in Voi, Taita Taveta — available for shoots, design & websites across Kenya.</p><p style="margin-top:14px" class="italic">“Capturing Moments Into Memories”</p><div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="https://wa.me/254735237048">Chat on WhatsApp</a><a href="mailto:steavekeith4@gmail.com" style="border:1px solid #fff;padding:11px 18px;border-radius:999px;font-size:.85rem;color:#fff">Send Email</a></div></div>
+<div class="contact-card">
+<a href="tel:+254791003683"><b>PHONE — CALL</b>0791 003 683</a>
+<a href="https://wa.me/254735237048"><b>WHATSAPP</b>0735 237 048</a>
+<a href="https://instagram.com/mosiria_"><b>INSTAGRAM</b>@mosiria_</a>
+<a><b>FACEBOOK</b>itz keith</a>
+<a href="mailto:steavekeith4@gmail.com"><b>EMAIL</b>steavekeith4@gmail.com</a>
+<a><b>LOCATION</b>Voi, Taita Taveta, Kenya</a>
+</div>
+</div>
+</div></section>
+
+<footer><div class="wrap" style="display:flex;justify-content:space-between;width:100%;flex-wrap:wrap;gap:10px"><span><b style="font-family:'Playfair Display',serif;color:#111">KEITH MOSIRIA.</b> — Capturing Moments Into Memories</span><span>Voi • Taita Taveta • © 2026</span></div></footer>
 </body>
 </html>
